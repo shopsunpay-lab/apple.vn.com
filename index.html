@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Store</title>
+
+<style>
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    background:#ffffff;
+    font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color:#1c1c1c;
+}
+
+.header{
+    padding:18px;
+    border-bottom:1px solid #eee;
+    text-align:center;
+    font-size:22px;
+    font-weight:600;
+}
+
+.container{
+    max-width:520px;
+    margin:0 auto;
+    padding:16px;
+}
+
+.product{
+    margin-bottom:40px;
+}
+
+.product img{
+    width:100%;
+    height:380px;
+    object-fit:contain;
+    background:#fafafa;
+    border-radius:14px;
+}
+
+.title{
+    font-size:22px;
+    font-weight:600;
+    margin:18px 0 8px;
+}
+
+.price{
+    font-size:24px;
+    font-weight:700;
+    margin-bottom:14px;
+}
+
+.qty{
+    margin-bottom:16px;
+}
+
+.qty label{
+    font-size:14px;
+    display:block;
+    margin-bottom:6px;
+}
+
+.qty input{
+    width:100%;
+    padding:14px;
+    font-size:16px;
+    border:1px solid #ccc;
+    border-radius:10px;
+}
+
+button{
+    width:100%;
+    padding:18px;
+    font-size:18px;
+    font-weight:600;
+    background:#000;
+    color:#fff;
+    border:none;
+    border-radius:14px;
+    cursor:pointer;
+}
+
+button:hover{
+    opacity:0.9;
+}
+
+.footer{
+    text-align:center;
+    font-size:13px;
+    color:#777;
+    padding:30px 10px;
+}
+</style>
+</head>
+<body>
+
+<div class="header">My Store</div>
+
+<div class="container">
+
+<!-- PRODUCT 1 -->
+<div class="product">
+    <img src="images/watch-1.jpg" alt="Apple Watch">
+
+    <div class="title">Apple Watch</div>
+    <div class="price">$220.00</div>
+
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+        <input type="hidden" name="cmd" value="_xclick">
+        <input type="hidden" name="business" value="few.infirm.9f@icloud.com">
+        <input type="hidden" name="item_name" value="Apple Watch">
+        <input type="hidden" name="amount" value="220">
+        <input type="hidden" name="currency_code" value="USD">
+
+        <div class="qty">
+            <label>Quantity</label>
+            <input type="number" name="quantity" value="1" min="1" max="10">
+        </div>
+
+        <button type="submit">Buy it now</button>
+    </form>
+</div>
+
+<!-- PRODUCT 2 -->
+<div class="product">
+    <img src="images/airpods.jpg" alt="Wireless Earbuds">
+
+    <div class="title">Wireless Earbuds</div>
+    <div class="price">$110.00</div>
+
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+        <input type="hidden" name="cmd" value="_xclick">
+        <input type="hidden" name="business" value="few.infirm.9f@icloud.com">
+        <input type="hidden" name="item_name" value="Wireless Earbuds">
+        <input type="hidden" name="amount" value="110">
+        <input type="hidden" name="currency_code" value="USD">
+
+        <div class="qty">
+            <label>Quantity</label>
+            <input type="number" name="quantity" value="1" min="1" max="10">
+        </div>
+
+        <button type="submit">Buy it now</button>
+    </form>
+</div>
+
+<!-- PRODUCT 3 -->
+<div class="product">
+    <img src="images/watch-2.jpg" alt="Apple Watch 2">
+
+    <div class="title">Apple Watch 2</div>
+    <div class="price">$375.00</div>
+
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+        <input type="hidden" name="cmd" value="_xclick">
+        <input type="hidden" name="business" value="few.infirm.9f@icloud.com">
+        <input type="hidden" name="item_name" value="Apple Watch 2">
+        <input type="hidden" name="amount" value="375">
+        <input type="hidden" name="currency_code" value="USD">
+
+        <div class="qty">
+            <label>Quantity</label>
+            <input type="number" name="quantity" value="1" min="1" max="10">
+        </div>
+
+        <button type="submit">Buy it now</button>
+    </form>
+</div>
+
+</div>
+
+<div class="footer">
+    © 2026 My Store · Secure checkout via PayPal
+</div>
+
+</body>
+</html>
